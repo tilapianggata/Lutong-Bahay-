@@ -1,0 +1,5 @@
+export const ALLERGENS = [['peanuts', 'Peanuts'], ['tree_nuts', 'Tree nuts'], ['seafood', 'Fish / seafood'], ['shellfish', 'Shellfish'], ['eggs', 'Eggs'], ['dairy', 'Milk and dairy'], ['soy', 'Soy'], ['wheat', 'Wheat']]
+export const DIETS = [['none', 'No restrictions'], ['vegetarian', 'Vegetarian'], ['vegan', 'Vegan'], ['pescatarian', 'Pescatarian'], ['meat_based', 'Meat-based'], ['other', 'Other']]
+export const LEVELS = [['beginner', 'Beginner', 'I need every step explained'], ['intermediate', 'Intermediate', 'I can follow most recipes'], ['advanced', 'Advanced', 'I cook without recipes sometimes'], ['professional', 'Professional / Chef', 'Cooking is my job']]
+export const EQUIPMENT = ['Stove', 'Rice cooker', 'Oven', 'Air fryer', 'Microwave', 'Blender', 'Pressure cooker']
+export const CATEGORIES = [['meat', 'Meat'], ['seafood', 'Seafood'], ['vegetable', 'Vegetables'], ['grain', 'Rice'], ['egg', 'Eggs'], ['seasoning', 'Seasonings'], ['spice', 'Spices'], ['other', 'Other']]
