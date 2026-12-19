@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root{--bg:#fbf6ec;--card:#ffffff;--ink:#2a1d12;--mut:#6b5c4b;--ac:#f5a524;--acink:#2b1a00;--line:#eadfce;color-scheme:light}
+.dark{--bg:#0b0907;--card:#17130f;--ink:#f7f1e8;--mut:#b6ab9b;--ac:#f5a524;--acink:#2b1a00;--line:#2c2620;color-scheme:dark}
+
+@layer base{
+  body{@apply bg-bg font-sans text-ink antialiased}
+  h1,h2,h3{@apply font-display font-extrabold leading-tight}
+  :focus-visible{@apply outline outline-2 outline-offset-2 outline-ac}
+}
+@layer components{
+  .card{@apply rounded-3xl bg-card shadow-sm ring-1 ring-line}
+  .btn{@apply inline-flex items-center justify-center gap-2 rounded-full bg-card px-5 py-3 font-bold text-ink ring-1 ring-line transition active:scale-95 disabled:opacity-50}
+  .btn-ac{@apply bg-ac text-acink ring-0}
+  .chip{@apply rounded-full bg-card px-4 py-2 text-sm font-bold text-ink ring-1 ring-line transition}
+  .chip[aria-pressed=true]{@apply bg-ac text-acink ring-0}
+  .field{@apply w-full rounded-2xl border border-line bg-card px-4 py-3 text-ink outline-none focus:ring-2 focus:ring-ac}
+  .tag{@apply rounded-full bg-bg px-3 py-1 text-xs font-bold text-mut}
+}
