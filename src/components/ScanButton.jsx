@@ -32,7 +32,7 @@ export default function ScanButton({ ings, onAdd }) {
     setBusy(true); setErr(''); setRes(null)
     try {
       const image = await toBase64Jpeg(file)
-      const { data, error } = await supabase.functions.invoke('scan-ingredients', { body: { image, mime: 'image/jpeg', known: ings.map((i) => i.name) } })
+      const { data, error } = await supabase.functions.invoke('swift-handler', { body: { image, mime: 'image/jpeg', known: ings.map((i) => i.name) } })
       if (error) throw new Error('Could not reach the scanner. Is it deployed?')
       if (data?.error) throw new Error(data.error)
       setRes(data); setSel(new Set(data.matches))
