@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Warm white + food-orange. Light: --acink is white on orange. Dark: dark text on a brighter orange. */
+:root{--bg:#f7f4f0;--card:#ffffff;--ink:#1c1917;--mut:#6b6560;--ac:#dc440a;--acink:#ffffff;--line:#ece6df;--tint:#fff0e6;--glow:#ffd9c2;color-scheme:light}
+.dark{--bg:#100e0d;--card:#1b1917;--ink:#f6f2ee;--mut:#aaa29a;--ac:#ff6b35;--acink:#1c0a00;--line:#2d2926;--tint:#2a1a12;--glow:#3a1f12;color-scheme:dark}
+
+@layer base{
+  body{@apply font-sans text-ink antialiased;background:radial-gradient(900px 420px at 90% -4%,var(--glow),transparent 60%),var(--bg);background-attachment:fixed;background-color:var(--bg)}
+  h1,h2,h3{@apply font-display font-extrabold leading-tight tracking-tight}
+  :focus-visible{@apply outline outline-2 outline-offset-2 outline-ac}
+}
+@layer components{
+  .card{@apply rounded-3xl border border-line bg-card shadow-sm}
+  .btn{@apply inline-flex items-center justify-center gap-2 rounded-full border border-line bg-card px-5 py-3 font-bold text-ink transition active:scale-95 disabled:opacity-50}
+  .btn-ac{@apply border-transparent bg-ac text-acink}
+  .chip{@apply rounded-full border border-line bg-card px-4 py-2 text-sm font-semibold text-ink transition}
+  .chip[aria-pressed=true]{@apply border-transparent bg-ac text-acink}
+  .field{@apply w-full rounded-2xl border border-line bg-card px-4 py-3 text-ink outline-none focus:ring-2 focus:ring-ac}
+  .tag{@apply rounded-full bg-tint px-3 py-1 text-xs font-semibold text-mut}
+  .row{@apply card flex items-center gap-3 p-4 font-bold transition active:scale-[.99]}
+}
